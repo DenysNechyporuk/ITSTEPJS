@@ -1,0 +1,29 @@
+/* Task 1 */
+a.external{
+    border-bottom: 2px dashed;
+    text-decoration: none;
+}
+
+/* Task 2 */
+.tree span{
+    cursor: pointer;
+}
+
+.tree span:hover{
+    font-weight: bold;
+}
+
+.tree li.closed > ul{
+    display: none;
+}
+
+/* Task 3 */
+.books li{
+    cursor: pointer;
+    padding: 3px;
+    user-select: none;
+}
+
+.books li.selected{
+    background-color: orange;
+}

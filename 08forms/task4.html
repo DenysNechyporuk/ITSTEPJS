@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Book shop</title>
+    <link rel="stylesheet" href="css/main.css">
+</head>
+<body>
+    <h1>Book shop</h1>
+    <form name="orderForm">
+        <div class="mt">
+            <label>
+                <span>Book:</span>
+                <select name="book">
+                    <option>Eloquent JavaScript</option>
+                    <option>JavaScript: The Good Parts</option>
+                    <option>You Don&#39;t Know JS</option>
+                    <option>JavaScript: The Definitive Guide</option>
+                </select>
+            </label>
+            <label>
+                <span>Count:</span>
+                <input name="count" type="number" value="1" min="1" required>
+            </label>
+        </div>
+        <div class="mt">
+            <label>
+                <span>Name:</span>
+                <input name="customer" type="text" required>
+            </label>
+            <label>
+                <span>Date:</span>
+                <input name="date" type="date" required>
+            </label>
+        </div>
+        <div class="mt">
+            <label>
+                <span>Address:</span>
+                <input name="address" type="text" required>
+            </label>
+        </div>
+        <div class="mt">
+            <label>
+                <span>Comment:</span>
+                <textarea name="comment" rows="3"></textarea>
+            </label>
+        </div>
+        <div class="mt">
+            <button type="reset">Cancel</button>
+            <button type="submit">Order</button>
+        </div>
+    </form>
+    <p id="result"></p>
+
+    <script src="js/task4.js"></script>
+</body>
+</html>

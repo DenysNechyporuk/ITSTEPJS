@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Forum</title>
+    <link rel="stylesheet" href="css/main.css">
+</head>
+<body>
+    <h1>Forum</h1>
+    <div id="messages">
+        <div class="message">
+            <h3>Admin</h3>
+            <p>Welcome to our forum!</p>
+        </div>
+    </div>
+
+    <h2>New message</h2>
+    <form name="messageForm">
+        <div class="mt">
+            <label>
+                <span>Name:</span>
+                <input name="author" type="text" required>
+            </label>
+        </div>
+        <div class="mt">
+            <label>
+                <span>Message:</span>
+                <textarea name="text" rows="4" required></textarea>
+            </label>
+        </div>
+        <div class="mt">
+            <button type="submit">Send</button>
+        </div>
+    </form>
+
+    <script src="js/task1.js"></script>
+</body>
+</html>

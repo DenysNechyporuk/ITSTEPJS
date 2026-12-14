@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Styled text</title>
+    <link rel="stylesheet" href="css/main.css">
+</head>
+<body>
+    <h1>Styled text</h1>
+    <form name="styleForm">
+        <div class="mt">
+            <label>
+                <span>Text:</span>
+                <textarea name="text" rows="3" required></textarea>
+            </label>
+        </div>
+        <div class="mt">
+            <label>
+                <span>Color:</span>
+                <input name="color" type="color" value="#000000">
+            </label>
+            <label>
+                <span>Size:</span>
+                <input name="size" type="number" value="16" min="8" max="72">
+            </label>
+            <label>
+                <span>Font:</span>
+                <select name="font">
+                    <option value="Arial">Arial</option>
+                    <option value="Georgia">Georgia</option>
+                    <option value="Courier New">Courier New</option>
+                    <option value="Verdana">Verdana</option>
+                </select>
+            </label>
+        </div>
+        <div class="mt">
+            <label><input name="bold" type="checkbox"> Bold</label>
+            <label><input name="italic" type="checkbox"> Italic</label>
+            <label><input name="underline" type="checkbox"> Underline</label>
+        </div>
+        <div class="mt">
+            <label><input type="radio" name="align" value="left" checked> Left</label>
+            <label><input type="radio" name="align" value="center"> Center</label>
+            <label><input type="radio" name="align" value="right"> Right</label>
+        </div>
+        <div class="mt">
+            <button type="submit">Show</button>
+        </div>
+    </form>
+    <p id="output"></p>
+
+    <script src="js/task3.js"></script>
+</body>
+</html>

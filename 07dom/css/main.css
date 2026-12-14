@@ -1,0 +1,58 @@
+/* Task 1 */
+.blocks{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-bottom: 10px;
+}
+
+.block{
+    width: 60px;
+    height: 40px;
+    cursor: pointer;
+}
+
+#add{
+    width: 100%;
+}
+
+/* Task 2 */
+.traffic{
+    display: flex;
+    gap: 15px;
+    margin: 30px;
+}
+
+.lights{
+    display: flex;
+    gap: 15px;
+    padding: 15px;
+    border: 2px solid gray;
+    border-radius: 10px;
+    background-color: linen;
+}
+
+.light{
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    background-color: gray;
+}
+
+.light.red{
+    background-color: red;
+}
+
+.light.yellow{
+    background-color: orange;
+}
+
+.light.green{
+    background-color: limegreen;
+}
+
+#next{
+    width: 100px;
+    font-size: 24px;
+}
+

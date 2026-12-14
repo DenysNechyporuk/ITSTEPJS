@@ -1,0 +1,36 @@
+body{
+    font-family: Arial, sans-serif;
+    max-width: 700px;
+    margin: 30px auto;
+}
+
+.mt{
+    margin-top: 10px;
+}
+
+label span{
+    display: inline-block;
+    min-width: 70px;
+}
+
+textarea{
+    vertical-align: top;
+    width: 400px;
+}
+
+/* Task 1 */
+.message{
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    padding: 5px 15px;
+    margin-bottom: 10px;
+}
+
+.message h3{
+    margin: 5px 0;
+}
+
+/* Task 2 */
+form[name="testForm"] label{
+    display: block;
+}
