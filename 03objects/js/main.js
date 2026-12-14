@@ -1,4 +1,3 @@
-// Task 1
 let car = {
     manufacturer: "Toyota",
     model: "Camry",
@@ -16,7 +15,6 @@ function printCar(car) {
 
 function getTravelTime(car, distance) {
     let driveTime = distance / car.averageSpeed;
-    // break after every 4 full hours, but not when the trip ends exactly then
     let breaks = Math.ceil(driveTime / 4) - 1;
     if (breaks < 0) {
         breaks = 0;
@@ -24,7 +22,6 @@ function getTravelTime(car, distance) {
     return driveTime + breaks;
 }
 
-// Task 2
 function gcd(a, b) {
     a = Math.abs(a);
     b = Math.abs(b);
@@ -81,7 +78,6 @@ function fractionToString(fraction) {
     return fraction.numerator + "/" + fraction.denominator;
 }
 
-// Task 3
 let time = {
     hours: 20,
     minutes: 30,
@@ -112,7 +108,6 @@ function addHours(time, hours) {
     addSeconds(time, hours * 3600);
 }
 
-// Tests
 printCar(car);
 document.write("Time for 300 km :: " + getTravelTime(car, 300).toFixed(2) + " h<br>");
 document.write("Time for 720 km :: " + getTravelTime(car, 720).toFixed(2) + " h<br>");

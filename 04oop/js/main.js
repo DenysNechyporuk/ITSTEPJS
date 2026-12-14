@@ -1,4 +1,3 @@
-// Task 1
 class PrintMachine
 {
     constructor(fontSize, color, fontFamily)
@@ -14,7 +13,6 @@ class PrintMachine
     }
 }
 
-// Task 2
 class News
 {
     constructor(title, text, tags, date)
@@ -48,7 +46,6 @@ class News
     }
 }
 
-// Task 3
 class NewsFeed
 {
     constructor()
@@ -87,7 +84,6 @@ class NewsFeed
     }
 }
 
-// Tests
 let printer = new PrintMachine(24, "purple", "Georgia");
 printer.print("Hello from PrintMachine!");
 

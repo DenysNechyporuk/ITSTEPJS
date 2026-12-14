@@ -1,4 +1,3 @@
-// get form by name
 const form = document.forms.messageForm;
 const messages = document.querySelector('#messages');
 

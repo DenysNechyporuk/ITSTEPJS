@@ -1,4 +1,3 @@
-// Task 1
 function compare(first, second) {
     if (first < second) {
         return -1;
@@ -9,7 +8,6 @@ function compare(first, second) {
     return 0;
 }
 
-// Task 2
 function factorial(number) {
     let result = 1;
     for (let i = 2; i <= number; i++) {
@@ -18,12 +16,10 @@ function factorial(number) {
     return result;
 }
 
-// Task 3
 function digitsToNumber(first, second, third) {
     return first * 100 + second * 10 + third;
 }
 
-// Task 4
 function getArea(width, height) {
     if (height == undefined) {
         return width * width;
@@ -31,7 +27,6 @@ function getArea(width, height) {
     return width * height;
 }
 
-// Task 5
 function isPerfect(number) {
     if (number < 2) {
         return false;
@@ -45,7 +40,6 @@ function isPerfect(number) {
     return sum == number;
 }
 
-// Task 6
 function printPerfectNumbers(min, max) {
     let line = "";
     for (let i = min; i <= max; i++) {
@@ -56,7 +50,6 @@ function printPerfectNumbers(min, max) {
     document.write(line + "<br>");
 }
 
-// Task 7
 function twoDigits(number) {
     if (number < 10) {
         return "0" + number;
@@ -70,12 +63,10 @@ function printTime(hours, minutes, seconds) {
     document.write(twoDigits(hours) + ":" + twoDigits(minutes) + ":" + twoDigits(seconds) + "<br>");
 }
 
-// Task 8
 function toSeconds(hours, minutes, seconds) {
     return hours * 3600 + minutes * 60 + seconds;
 }
 
-// Task 9
 function secondsToTime(totalSeconds) {
     let hours = Math.floor(totalSeconds / 3600);
     let minutes = Math.floor(totalSeconds % 3600 / 60);
@@ -83,7 +74,6 @@ function secondsToTime(totalSeconds) {
     return twoDigits(hours) + ":" + twoDigits(minutes) + ":" + twoDigits(seconds);
 }
 
-// Task 10
 function getTimeDifference(hours1, minutes1, seconds1, hours2, minutes2, seconds2) {
     let difference = toSeconds(hours1, minutes1, seconds1) - toSeconds(hours2, minutes2, seconds2);
     if (difference < 0) {
@@ -92,7 +82,6 @@ function getTimeDifference(hours1, minutes1, seconds1, hours2, minutes2, seconds
     return secondsToTime(difference);
 }
 
-// Tests
 document.write("1) compare(3, 7) :: " + compare(3, 7) + "<br>");
 document.write("   compare(7, 3) :: " + compare(7, 3) + "<br>");
 document.write("   compare(5, 5) :: " + compare(5, 5) + "<br>");

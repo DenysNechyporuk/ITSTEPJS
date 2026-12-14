@@ -3,7 +3,6 @@ let ball = document.querySelector("#ball");
 
 field.addEventListener("click", (e) => {
     let size = ball.offsetWidth;
-    // center of the ball goes to the click point, but the ball stays inside the field
     let x = e.clientX - size / 2;
     let y = e.clientY - size / 2;
     x = Math.max(0, Math.min(x, field.clientWidth - size));

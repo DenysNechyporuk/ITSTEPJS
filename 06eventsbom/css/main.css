@@ -1,10 +1,8 @@
-/* Task 1 */
 a.external{
     border-bottom: 2px dashed;
     text-decoration: none;
 }
 
-/* Task 2 */
 .tree span{
     cursor: pointer;
 }
@@ -17,7 +15,6 @@ a.external{
     display: none;
 }
 
-/* Task 3 */
 .books li{
     cursor: pointer;
     padding: 3px;
